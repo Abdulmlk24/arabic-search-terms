@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-search-terms"
+version = "0.1.0"
+license = {file = "LICENSE"}
+description = "Arabic search terms and query word coverage"
+requires-python = ">=3.9"
+readme = "README.md"
+
+[tool.setuptools]
+py-modules = ["arabic_terms"]
